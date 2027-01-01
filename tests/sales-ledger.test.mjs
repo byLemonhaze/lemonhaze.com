@@ -97,6 +97,20 @@ test("sales ledger formatters handle valid and invalid values", () => {
   );
 });
 
+test("legacy relative sale dates preserve units including minutes and months", (t) => {
+  const now = Date.UTC(2027, 0, 1);
+  t.mock.method(Date, 'now', () => now);
+  const day = 86_400_000;
+  const examples = [
+    ['1 second ago', 1000], ['2 mins', 120000], ['3hrs', 10800000],
+    ['502d', 502 * day], ['2 weeks', 14 * day], ['1 mo', 30.4375 * day],
+    ['2 months ago', 60.875 * day], ['1yr', 365.25 * day],
+  ];
+  for (const [label, delta] of examples) {
+    assert.equal(parseSalesTimestampMs(label), now - delta, label);
+  }
+});
+
 test("collection coverage raises resale volume without fabricating a trade count", () => {
   const summary = computeSalesSummary({
     summaryRows: [

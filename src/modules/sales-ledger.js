@@ -41,6 +41,17 @@ function clean(value) {
     .trim();
 }
 
+const DAY_MS = 24 * 60 * 60 * 1000;
+const RELATIVE_UNITS_MS = {
+  s: 1000,
+  m: 60 * 1000,
+  h: 60 * 60 * 1000,
+  d: DAY_MS,
+  w: 7 * DAY_MS,
+  mo: 30.4375 * DAY_MS,
+  y: 365.25 * DAY_MS,
+};
+
 function parseRelativeTimestampMs(raw) {
   const m = raw
     .toLowerCase()
@@ -48,20 +59,9 @@ function parseRelativeTimestampMs(raw) {
   if (!m) return Number.NaN;
 
   const amount = Number(m[1]);
-  const unit = m[2];
-  if (!Number.isFinite(amount) || amount < 0) return Number.NaN;
-
-  let factorMs = Number.NaN;
-  if (unit === 's' || unit.startsWith('sec')) factorMs = 1000;
-  else if (unit === 'm' || unit.startsWith('min')) factorMs = 60 * 1000;
-  else if (unit === 'h' || unit.startsWith('hr') || unit.startsWith('hour')) factorMs = 60 * 60 * 1000;
-  else if (unit === 'd' || unit.startsWith('day')) factorMs = 24 * 60 * 60 * 1000;
-  else if (unit === 'w' || unit.startsWith('week')) factorMs = 7 * 24 * 60 * 60 * 1000;
-  else if (unit === 'mo' || unit.startsWith('month')) factorMs = 30.4375 * 24 * 60 * 60 * 1000;
-  else if (unit === 'y' || unit.startsWith('yr') || unit.startsWith('year')) factorMs = 365.25 * 24 * 60 * 60 * 1000;
-  if (!Number.isFinite(factorMs)) return Number.NaN;
-
-  return Date.now() - Math.round(amount * factorMs);
+  if (!Number.isFinite(amount)) return Number.NaN;
+  const unit = m[2].startsWith('mo') ? 'mo' : m[2][0];
+  return Date.now() - Math.round(amount * RELATIVE_UNITS_MS[unit]);
 }
 
 export function parseSalesTimestampMs(value) {
@@ -200,18 +200,50 @@ export async function getSalesIndex() {
   return loadSalesIndex();
 }
 
-export function computeSalesSummary(indexPayload) {
+function summaryRows(indexPayload) {
   const inscriptions = indexPayload?.inscriptions && typeof indexPayload.inscriptions === 'object'
     ? indexPayload.inscriptions
     : {};
-  const rows = Array.isArray(indexPayload?.summaryRows)
+  return Array.isArray(indexPayload?.summaryRows)
     ? indexPayload.summaryRows
     : Object.values(inscriptions).flatMap((events) => (
       Array.isArray(events) ? events : []
     ));
+}
 
+function collectionTotal(byCollection, slug) {
+  if (!byCollection.has(slug)) {
+    byCollection.set(slug, {
+      slug, sales: 0, primarySales: 0, secondarySales: 0,
+      primaryBtc: 0, secondaryBtc: 0, totalBtc: 0,
+    });
+  }
+  return byCollection.get(slug);
+}
+
+function isAggregate(event, saleType) {
+  return saleType === 'secondary'
+    && clean(event.entryType).toLowerCase() === 'bundle-sale'
+    && (Number.isFinite(Number(event.aggregateSalesCount))
+      || clean(event.source).toLowerCase().includes('aggregate'));
+}
+
+function applyCoverage(coverageRows, byCollection, outsideSnapshot) {
+  if (!Array.isArray(coverageRows)) return;
+  for (const coverage of coverageRows) {
+    const volumeBTC = Number(coverage?.volumeBTC);
+    if (!Number.isFinite(volumeBTC) || volumeBTC < 0) continue;
+    const slug = canonicalCollectionSlug(coverage.collectionSlug);
+    const current = collectionTotal(byCollection, slug);
+    const unindexed = outsideSnapshot.get(`${slug}:${coverage.asOf}`) || 0;
+    const secondaryFloor = Math.max(0, volumeBTC - current.primaryBtc) + unindexed;
+    current.secondaryBtc = Math.max(current.secondaryBtc, secondaryFloor);
+    current.totalBtc = current.primaryBtc + current.secondaryBtc;
+  }
+}
+
+export function computeSalesSummary(indexPayload) {
   let primaryBtc = 0;
-  let secondaryBtc = 0;
   let primarySales = 0;
   let secondarySales = 0;
   let excludedAggregateRows = 0;
@@ -219,7 +251,7 @@ export function computeSalesSummary(indexPayload) {
   const byCollection = new Map();
   const outsideSnapshot = new Map();
 
-  for (const event of rows) {
+  for (const event of summaryRows(indexPayload)) {
     const price = Number(event?.priceBTC);
     if (!Number.isFinite(price)) continue;
 
@@ -229,44 +261,22 @@ export function computeSalesSummary(indexPayload) {
       continue;
     }
 
-    const entryType = clean(event?.entryType).toLowerCase();
-    const source = clean(event?.source).toLowerCase();
-    const isPrimaryAdjustment = saleType === 'primary' && entryType === 'primary-adjustment';
-    const isSecondaryAggregate = saleType === 'secondary'
-      && entryType === 'bundle-sale'
-      && (
-        Number.isFinite(Number(event?.aggregateSalesCount))
-        || source.includes('aggregate')
-      );
-    if (isSecondaryAggregate) {
+    if (isAggregate(event, saleType)) {
       excludedAggregateRows += 1;
       continue;
     }
 
-    const isPrimary = saleType === 'primary';
-    if (isPrimary) {
-      primaryBtc += price;
-      if (!isPrimaryAdjustment) primarySales += 1;
-    } else {
-      secondaryBtc += price;
-      secondarySales += 1;
-    }
-
     const slug = canonicalCollectionSlug(event.collectionSlug);
-    const current = byCollection.get(slug) || {
-      slug,
-      sales: 0,
-      primarySales: 0,
-      secondarySales: 0,
-      primaryBtc: 0,
-      secondaryBtc: 0,
-      totalBtc: 0,
-    };
-    if (!isPrimaryAdjustment) current.sales += 1;
-    if (isPrimary) {
-      if (!isPrimaryAdjustment) current.primarySales += 1;
+    const current = collectionTotal(byCollection, slug);
+    if (saleType === 'primary') {
+      primaryBtc += price;
       current.primaryBtc += price;
+      if (clean(event.entryType).toLowerCase() !== 'primary-adjustment') {
+        primarySales += 1;
+        current.primarySales += 1;
+      }
     } else {
+      secondarySales += 1;
       current.secondarySales += 1;
       current.secondaryBtc += price;
       // Only the audited snapshot can establish that this trade was absent.
@@ -276,35 +286,12 @@ export function computeSalesSummary(indexPayload) {
         outsideSnapshot.set(key, (outsideSnapshot.get(key) || 0) + price);
       }
     }
+    current.sales = current.primarySales + current.secondarySales;
     current.totalBtc += price;
-    byCollection.set(slug, current);
   }
 
-  const marketplaceCoverage = Array.isArray(indexPayload?.marketplaceCoverage)
-    ? indexPayload.marketplaceCoverage
-    : [];
-  for (const coverage of marketplaceCoverage) {
-    const volumeBTC = Number(coverage?.volumeBTC);
-    if (!Number.isFinite(volumeBTC) || volumeBTC < 0) continue;
-
-    const slug = canonicalCollectionSlug(coverage?.collectionSlug);
-    const current = byCollection.get(slug) || {
-      slug,
-      sales: 0,
-      primarySales: 0,
-      secondarySales: 0,
-      primaryBtc: 0,
-      secondaryBtc: 0,
-      totalBtc: 0,
-    };
-    const unindexed = outsideSnapshot.get(`${slug}:${coverage.asOf}`) || 0;
-    const secondaryFloor = Math.max(0, volumeBTC - current.primaryBtc) + unindexed;
-    current.secondaryBtc = Math.max(current.secondaryBtc, secondaryFloor);
-    current.totalBtc = current.primaryBtc + current.secondaryBtc;
-    byCollection.set(slug, current);
-  }
-
-  secondaryBtc = [...byCollection.values()].reduce(
+  applyCoverage(indexPayload?.marketplaceCoverage, byCollection, outsideSnapshot);
+  const secondaryBtc = [...byCollection.values()].reduce(
     (sum, collection) => sum + collection.secondaryBtc,
     0,
   );
