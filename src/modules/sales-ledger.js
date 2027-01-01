@@ -217,6 +217,7 @@ export function computeSalesSummary(indexPayload) {
   let excludedAggregateRows = 0;
   let unclassifiedSales = 0;
   const byCollection = new Map();
+  const outsideSnapshot = new Map();
 
   for (const event of rows) {
     const price = Number(event?.priceBTC);
@@ -268,6 +269,12 @@ export function computeSalesSummary(indexPayload) {
     } else {
       current.secondarySales += 1;
       current.secondaryBtc += price;
+      // Only the audited snapshot can establish that this trade was absent.
+      // A later indexer refresh may include it.
+      if (event.outsideOrdNetSnapshot) {
+        const key = `${slug}:${event.outsideOrdNetSnapshot}`;
+        outsideSnapshot.set(key, (outsideSnapshot.get(key) || 0) + price);
+      }
     }
     current.totalBtc += price;
     byCollection.set(slug, current);
@@ -290,7 +297,8 @@ export function computeSalesSummary(indexPayload) {
       secondaryBtc: 0,
       totalBtc: 0,
     };
-    const secondaryFloor = Math.max(0, volumeBTC - current.primaryBtc);
+    const unindexed = outsideSnapshot.get(`${slug}:${coverage.asOf}`) || 0;
+    const secondaryFloor = Math.max(0, volumeBTC - current.primaryBtc) + unindexed;
     current.secondaryBtc = Math.max(current.secondaryBtc, secondaryFloor);
     current.totalBtc = current.primaryBtc + current.secondaryBtc;
     byCollection.set(slug, current);

@@ -113,3 +113,21 @@ test("collection coverage raises resale volume without fabricating a trade count
   assert.equal(summary.secondarySales, 1);
   assert.equal(summary.totalBtc, 0.8);
 });
+
+test("trades missing from an audited snapshot raise its floor exactly once", () => {
+  const collectionSlug = 'deprivation-by-lemonhaze';
+  const asOf = '2027-01-01T12:00:00Z';
+  const rows = [
+    { collectionSlug, saleType: 'secondary', priceBTC: 0.1 },
+    { collectionSlug, saleType: 'secondary', priceBTC: 0.03, outsideOrdNetSnapshot: asOf },
+  ];
+  function volume(volumeBTC, stamp) {
+    return computeSalesSummary({
+      summaryRows: rows,
+      marketplaceCoverage: [{ collectionSlug: 'deprivation-prints-by-lemonhaze', volumeBTC, asOf: stamp }],
+    }).secondaryBtc;
+  }
+  assert.equal(volume(0.2, asOf), 0.23);
+  assert.equal(volume(0.04, asOf), 0.13);
+  assert.equal(volume(0.23, '2027-01-02T12:00:00Z'), 0.23);
+});

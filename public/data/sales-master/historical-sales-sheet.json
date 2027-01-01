@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-09-07T12:10:54.072Z",
-  "source": "historical-sales-sheet+ord.net-reconciliation",
-  "rowCount": 1684,
+  "generatedAt": "2027-01-01T16:30:45.146Z",
+  "source": "historical-sales-sheet+marketplace-reconciliation",
+  "rowCount": 1746,
   "rows": [
     {
       "entryType": "inscription-sale",
@@ -4897,22 +4897,30 @@
       "inscriptionId": "2122a17bb5768eeb32dec11845f6b08de276477c84a114380fba9ca88678d835i0",
       "collectionSlug": "minute-papillon-editions-by-lemonhaze",
       "collectionName": "Minute, papillon! Edition",
-      "artworkName": null,
+      "artworkName": "Minute, papillon! Edition 11 of 21",
       "timestamp": "2025-08-29T15:54:11.000Z",
-      "saleType": "primary",
+      "saleType": "secondary",
       "priceBTC": 0.00393,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "df3aea3a3cd115b3098220826c8218291e4638f7e45a49645a3e82f0926b9a1f",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00393
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "419ee8f1d7c9ed49288c5fcb70629f32fa00334f6246834cca540c8c9d3d823ai0",
       "collectionSlug": "minute-papillon-editions-by-lemonhaze",
       "collectionName": "Minute, papillon! Edition",
-      "artworkName": null,
+      "artworkName": "Minute, papillon! Edition 14 of 21",
       "timestamp": "2025-08-31T14:25:17.000Z",
-      "saleType": "primary",
+      "saleType": "secondary",
       "priceBTC": 0.00442,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "3def0bb34fd3ef1588fc9b79697d69c3eb2736264e09a8fcfc52775800f89dfe",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00442
     },
     {
       "entryType": "inscription-sale",
@@ -4930,33 +4938,45 @@
       "inscriptionId": "3bb05fd22ec8ec323faf7647cf9500e0b72fe9783dc84109ecade7c603d3beabi0",
       "collectionSlug": "minute-papillon-editions-by-lemonhaze",
       "collectionName": "Minute, papillon! Edition",
-      "artworkName": null,
+      "artworkName": "Minute, papillon! Edition 19 of 21",
       "timestamp": "2025-09-05T02:39:21.000Z",
-      "saleType": "primary",
+      "saleType": "secondary",
       "priceBTC": 0.00578035,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "c5ee4e8c261688c15ae1158ce20eb502e076dc5bb45b7aa5682d86d8f52a1ac0",
+      "marketplace": "gamma",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00578035
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "19fc30231abc4d4b4e2888674eb6ddc33d0d332518d9e3e17351ae96300e252ci0",
       "collectionSlug": "minute-papillon-editions-by-lemonhaze",
       "collectionName": "Minute, papillon! Edition",
-      "artworkName": null,
+      "artworkName": "Minute, papillon! Edition 3 of 21",
       "timestamp": "2025-09-05T03:11:49.000Z",
-      "saleType": "primary",
+      "saleType": "secondary",
       "priceBTC": 0.004985,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "fc665efa8022912386e95ee3c7dfee99a186172c43aabde2eea4401f74b77e4a",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.004985
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "09e834fd2f45e751406b4794e5e13b4f1b3d9973f92f034eb2a35030f8f99cfai0",
       "collectionSlug": "minute-papillon-editions-by-lemonhaze",
       "collectionName": "Minute, papillon! Edition",
-      "artworkName": null,
+      "artworkName": "Minute, papillon! Edition 13 of 21",
       "timestamp": "2025-09-07T15:33:18.000Z",
-      "saleType": "primary",
+      "saleType": "secondary",
       "priceBTC": 0.00686555,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "ff61b9fc65b05c612b45125b22720f517eb3cc36086a2f972ec3d725b4cae993",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00686555
     },
     {
       "entryType": "inscription-sale",
@@ -11208,7 +11228,12 @@
       "timestamp": "2025-10-21T03:54:18.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0011973,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "3d030a91b37382e9d33f7980df6eec8a38de7bba7c576614a8f042b60571edd9",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0011973,
+      "priceUSDAtSale": 130.84962443
     },
     {
       "entryType": "inscription-sale",
@@ -11219,18 +11244,28 @@
       "timestamp": "2025-10-21T15:33:55.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0003018,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "6639fb701e1fdffb3e17ef1c7e4db4b169d98cc77eb292a6cfafcee418c6b9eb",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0003018,
+      "priceUSDAtSale": 34.15832458
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "cb98ede68ed81550216e07d6cbbe85cd47e511999bc3a6edcbc0a304bb92e76bi0",
       "collectionSlug": "prints-trilogy-by-lemonhaze",
       "collectionName": "Trilogy prints",
-      "artworkName": null,
+      "artworkName": "Glass Breaker #8",
       "timestamp": "2025-10-29T02:28:18.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00441546,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "6b5434858f1dcdf99cc06a9f8a326f41c816c98f1fdfee945bffe3e1d3c26847",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00441546,
+      "priceUSDAtSale": 497.66645245
     },
     {
       "entryType": "inscription-sale",
@@ -11241,7 +11276,12 @@
       "timestamp": "2025-11-01T03:05:00.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0008988,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "49b70c14fbb61378e3c0f1082c33dad1dba23e071def6114c512a37f40e40bfb",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0008988,
+      "priceUSDAtSale": 98.6895882
     },
     {
       "entryType": "bundle-sale",
@@ -11266,7 +11306,12 @@
       "timestamp": "2025-11-03T22:18:22.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0011376,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "9b8ca3ba6a276cecf3f6f0281b7087a761ca43f6811403ea2b3fd48d2dc7f992",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0011376,
+      "priceUSDAtSale": 121.199904
     },
     {
       "entryType": "inscription-sale",
@@ -11277,7 +11322,12 @@
       "timestamp": "2025-11-05T04:36:15.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0023913,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "904e5fc43b999b8b079e67dcd5b1f6c648844463d0567dcf22ae38a3577d94ac",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0023913,
+      "priceUSDAtSale": 243.53003983
     },
     {
       "entryType": "inscription-sale",
@@ -11288,7 +11338,12 @@
       "timestamp": "2025-11-06T20:40:51.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0011973,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "8260ea9a277d9ab6484b00ae3816507d8c41d8c9e12f418c17d9c59bad0bc51e",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0011973,
+      "priceUSDAtSale": 120.73253521
     },
     {
       "entryType": "inscription-sale",
@@ -11299,7 +11354,12 @@
       "timestamp": "2025-11-07T15:18:09.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00120725,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "ffec4feeb3b4de375bf99ad3592d986427aff4e3a97ef5b74d433cf407dfc7cc",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00120725,
+      "priceUSDAtSale": 121.68152832
     },
     {
       "entryType": "inscription-sale",
@@ -11310,7 +11370,12 @@
       "timestamp": "2025-11-08T21:30:55.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0012968,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "b5a96c6dc55f0ae01f9a2e53b182727aaa6d689d0f4010ddc06863b68e8af665",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0012968,
+      "priceUSDAtSale": 132.36651572
     },
     {
       "entryType": "inscription-sale",
@@ -11321,7 +11386,12 @@
       "timestamp": "2025-11-08T21:30:55.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0024908,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "7071e366c8dc79a7be392ded2bd8074af1324dc2c2c0882f7dd5850bc3e40a93",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0024908,
+      "priceUSDAtSale": 254.24006582
     },
     {
       "entryType": "inscription-sale",
@@ -11332,18 +11402,28 @@
       "timestamp": "2025-11-18T08:01:33.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0009983,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "3a645d9d16795c73be65663aa404000846bd8b186bc20cd005d8a5f0d4ecf162",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0009983,
+      "priceUSDAtSale": 90.38070116
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i372",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº373",
       "timestamp": "2025-11-20T14:17:10.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0007794,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "ec13afa58de15a245b40e0de4a5b44c843e1062f4d6644feec1f182c7b645dea",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0007794,
+      "priceUSDAtSale": 70.78187349
     },
     {
       "entryType": "inscription-sale",
@@ -11354,7 +11434,12 @@
       "timestamp": "2025-11-20T16:58:43.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00098139,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "2cb883ff80203a902a51d1fcf6c174f67d89be3f1728605e42a0918c4a0d1ab5",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00098139,
+      "priceUSDAtSale": 86.05023798
     },
     {
       "entryType": "inscription-sale",
@@ -11365,7 +11450,12 @@
       "timestamp": "2025-11-24T04:11:06.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00098338,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "b9f7b87896416d9f798517b03c85b734b9f5de77ebcba8344f943d89bae26e70",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00098338,
+      "priceUSDAtSale": 86.08590141
     },
     {
       "entryType": "inscription-sale",
@@ -11376,7 +11466,12 @@
       "timestamp": "2025-11-30T03:47:57.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0010978,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "b8357f307ab3f1247224cbf77fe0654de84cc004660c22ad195c55347a1f0912",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0010978,
+      "priceUSDAtSale": 99.84074934
     },
     {
       "entryType": "inscription-sale",
@@ -11387,7 +11482,12 @@
       "timestamp": "2025-12-03T05:42:53.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00134655,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "ce1925c568e02bb50ca30524982e6936a31a599841aebd83808981979c8bc57b",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00134655,
+      "priceUSDAtSale": 126.0078464
     },
     {
       "entryType": "inscription-sale",
@@ -11398,7 +11498,12 @@
       "timestamp": "2025-12-08T15:10:41.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0013764,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "154dd1c4a149dbf48bab3090ee60e88eddd45cd1d6fbd6ee2e2b78426a3493fb",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0013764,
+      "priceUSDAtSale": 124.53935598
     },
     {
       "entryType": "inscription-sale",
@@ -11409,7 +11514,12 @@
       "timestamp": "2025-12-08T18:44:52.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0018938,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "d64db6bbca70431e63f25a445b7b32bccf7e9cbc163f6a4ac766e813b2f98e80",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0018938,
+      "priceUSDAtSale": 171.25652338
     },
     {
       "entryType": "inscription-sale",
@@ -11417,10 +11527,15 @@
       "collectionSlug": "lotus-by-lemonhaze",
       "collectionName": "Lotus",
       "artworkName": "Lotus #4",
-      "timestamp": "2025-12-20 00:00:00 UTC",
+      "timestamp": "2025-12-21T04:38:03.000Z",
       "saleType": "secondary",
       "priceBTC": 0.02,
-      "source": "manual-private"
+      "source": "manual-private",
+      "transactionId": "2c55e143a8348b60118efa42df74c11827d64fc889b2cc60a943ef36aa22354b",
+      "marketplace": "magiceden",
+      "priceBasis": "gross",
+      "settlementPriceBTC": 0.0196,
+      "indexedPriceBTC": 0.0201
     },
     {
       "entryType": "inscription-sale",
@@ -11431,7 +11546,12 @@
       "timestamp": "2025-12-29T12:44:04.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00050296,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "35c9c7be65f3db13eec847eeaff895bef3312a0b26d0800224afcc159da7cc4c",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00050296,
+      "priceUSDAtSale": 43.85091464
     },
     {
       "entryType": "inscription-sale",
@@ -11442,7 +11562,12 @@
       "timestamp": "2025-12-29T12:44:04.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0005008,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "6363027f54efe7747a6ba35b0fc2d4e8aa2dc5b278b9b58f47ad08320914841e",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0005008,
+      "priceUSDAtSale": 43.66259355
     },
     {
       "entryType": "inscription-sale",
@@ -11453,7 +11578,12 @@
       "timestamp": "2025-12-29T12:44:04.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0006003,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "cdf994b7df701df99f4bc272b290b383d76af7958888b3b06d18a98d8fd99837",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0006003,
+      "priceUSDAtSale": 52.33756971
     },
     {
       "entryType": "inscription-sale",
@@ -11464,7 +11594,12 @@
       "timestamp": "2025-12-29T12:44:04.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00060246,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "7cb3ab7342356d7a928198e236aa356545b3f043b5f65cc4286f286f87566004",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00060246,
+      "priceUSDAtSale": 52.5258908
     },
     {
       "entryType": "inscription-sale",
@@ -11475,29 +11610,44 @@
       "timestamp": "2025-12-29T12:44:04.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0006003,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "6666acf52ba91368cbeaf567f427c33862f49f5602ce9c9278b2d9384b90038b",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0006003,
+      "priceUSDAtSale": 52.33756971
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i335",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº336",
       "timestamp": "2026-01-09T16:36:42.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0009833,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "c47f666de2b3f89583b3b98b2c096ff81bf310835a3f4f5ded0cabf7db6cdc87",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0009833,
+      "priceUSDAtSale": 89.75239878
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i334",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº335",
       "timestamp": "2026-01-09T20:52:08.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0012968,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "6b16333bd0cc30a86766f11f3d225de4caf0b6b4fd92f6195f7610df1c1d9f0e",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0012968,
+      "priceUSDAtSale": 116.93777288
     },
     {
       "entryType": "inscription-sale",
@@ -11508,18 +11658,28 @@
       "timestamp": "2026-01-11T23:18:00.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0014958,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "d4771cfc80abd252854c9cd86ff2ef6249dbb180c3662f7290b88e790c103c1e",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0014958,
+      "priceUSDAtSale": 135.89345992
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i53",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº54",
       "timestamp": "2026-01-17T04:22:14.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0010978,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "e134c0091f092db3028c3f1c7db2544a1087f9c9ca7ed3b0b4eb80f9c76cd500",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0010978,
+      "priceUSDAtSale": 104.54408681
     },
     {
       "entryType": "inscription-sale",
@@ -11530,7 +11690,12 @@
       "timestamp": "2026-01-23T02:01:26.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00114755,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "f615807758e955d8b9715c0658119c95ef825f3bf73afa8bfd3bf2bd4455fba2",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00114755,
+      "priceUSDAtSale": 103.02198978
     },
     {
       "entryType": "inscription-sale",
@@ -11541,7 +11706,12 @@
       "timestamp": "2026-01-23T03:28:55.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0014958,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "10c079212ce3c452cdd3b290c4189c6446c5af73581a844629c86e5b4836112a",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0014958,
+      "priceUSDAtSale": 134.3063862
     },
     {
       "entryType": "inscription-sale",
@@ -11552,7 +11722,12 @@
       "timestamp": "2026-01-26T16:33:39.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0014958,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "428d4c9f03c7fc77ca57596c96e986eaf0e701a7470498a84c9d158d490cccab",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0014958,
+      "priceUSDAtSale": 131.07768694
     },
     {
       "entryType": "inscription-sale",
@@ -11563,7 +11738,12 @@
       "timestamp": "2026-01-28T17:05:13.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0014958,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "8a931244dd7e2d723c15d6cf2f8c846fedc183019f7fc78a5bbc5851b2eee90c",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0014958,
+      "priceUSDAtSale": 133.98971038
     },
     {
       "entryType": "inscription-sale",
@@ -11574,139 +11754,204 @@
       "timestamp": "2026-02-08T01:11:38.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00168485,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "270a2f9f3c5481eba43e68e279d42e295e80060f4b793556a5a1d82620ca5b65",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00168485,
+      "priceUSDAtSale": 116.6618614
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i258",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº259",
       "timestamp": "2026-02-08T03:00:18.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00124705,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "d72f6da115d01d067549051cdcda26baf49440dda90e374c9a367bbd30adc053",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00124705,
+      "priceUSDAtSale": 86.50176043
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i213",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº214",
       "timestamp": "2026-02-08T03:00:18.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00186395,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "8179607b91fc86107f0337bb6b1767c4b4ddcbec1a3a880c6a58d4e056c2a011",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00186395,
+      "priceUSDAtSale": 129.29309678
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i1",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº2",
       "timestamp": "2026-02-11T00:12:31.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0019933,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "c8c352f193af834e9768c6a5b38f39d2c97b434a741bb73ac90fb51ea3e731c4",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0019933,
+      "priceUSDAtSale": 137.1330601
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i165",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº166",
       "timestamp": "2026-02-11T00:12:31.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00168485,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "d1279d0d9432aca25b655f605384cfe1194031e1e7e09eb28bb0cc59d958033e",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00168485,
+      "priceUSDAtSale": 115.91262545
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i22",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº23",
       "timestamp": "2026-02-12T04:28:02.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00246593,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "75e9be002142e74d62d7169d200526cb69b820af04fc94944425696f9816b8a4",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00246593,
+      "priceUSDAtSale": 165.62875042
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i117",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº118",
       "timestamp": "2026-02-12T04:52:21.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00184306,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "065c7b7e80168db9461d9ad5aafec274900e076772da555ce0c9599368c3df70",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00184306,
+      "priceUSDAtSale": 123.60028497
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i376",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº377",
       "timestamp": "2026-02-14T17:47:42.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00168485,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "e3020c36a4e2779fc828a8cd810ce8fb80ef474379aa11057d00a96273731110",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00168485,
+      "priceUSDAtSale": 117.38996932
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i121",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº122",
       "timestamp": "2026-02-21T06:22:57.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00179331,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "fffb7086e3984f315fc31b1b7406b14c08f331a04ec2d33d8afc7e04bc2bf617",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00179331,
+      "priceUSDAtSale": 121.74320709
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i386",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº387",
       "timestamp": "2026-02-21T06:22:57.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0017943,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "30d312feb41ac8beee9261afead323c1dc84279efc32186d10009fee87c5cd45",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0017943,
+      "priceUSDAtSale": 121.81041565
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i236",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº237",
       "timestamp": "2026-02-21T06:22:57.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0018739,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "0635ca088b864aab80b19a3ed46e60cdfc7df7010e32bb1b561df386f0762814",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0018739,
+      "priceUSDAtSale": 127.21425508
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i296",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº297",
       "timestamp": "2026-02-21T06:22:57.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0018938,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "4bdafcb18189b3ca0015764924e027193989a5f2743b9b97a724652474f5fc70",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0018938,
+      "priceUSDAtSale": 128.56521493
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i190",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº191",
       "timestamp": "2026-02-21T06:22:57.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0022918,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "58b347472334c5b81b1932b14b69be5a62b209f00796701c2b7db9d365f1fef9",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0022918,
+      "priceUSDAtSale": 155.58441207
     },
     {
       "entryType": "inscription-sale",
@@ -11717,7 +11962,12 @@
       "timestamp": "2026-02-21T06:22:57.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0024908,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "9fcf26d3b1c053bc7e71208ad63d65ed4d89d4e0c657afa9d27cbbdd5c263e7f",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0024908,
+      "priceUSDAtSale": 169.09401064
     },
     {
       "entryType": "bundle-sale",
@@ -11739,33 +11989,48 @@
       "inscriptionId": "965db400bd64eb09d2d512505e3a4ee3e4b95fb7a867e6be3447bc1406338b46i0",
       "collectionSlug": "minute-papillon-editions-by-lemonhaze",
       "collectionName": "Minute, papillon! Edition",
-      "artworkName": null,
+      "artworkName": "Minute, papillon! Edition 9 of 21",
       "timestamp": "2026-02-23T23:42:58.000Z",
-      "saleType": "primary",
+      "saleType": "secondary",
       "priceBTC": 0.00402,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "408cadbcad0d71126c28eb5a6e2e1fc09b5094798abf5c3a1af44b242dda113b",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00392,
+      "priceUSDAtSale": 260.110884
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i339",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
+      "artworkName": "BEST BEFORE Nº340",
       "timestamp": "2026-02-25T01:49:28.000Z",
       "saleType": "secondary",
       "priceBTC": 0.0022122,
-      "source": "bestinslot-v2api"
+      "source": "bestinslot-v2api",
+      "transactionId": "5ce7977e814871d5f4788dd03516014e3a9c66ec141c9497006f6b4464f4c1cc",
+      "marketplace": "magiceden",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0022122,
+      "priceUSDAtSale": 146.0877593
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i68",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": null,
-      "artworkName": null,
-      "timestamp": "2026-03-04 00:00:00 UTC",
+      "artworkName": "BEST BEFORE Nº69",
+      "timestamp": "2026-03-05T02:55:08.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00239,
-      "source": "manual-secondary"
+      "source": "manual-secondary",
+      "transactionId": "83fe6b0da07129a5d017c4ee4af43b43baaabf820d497461fd2356338bce556a",
+      "marketplace": "magiceden",
+      "priceBasis": "gross",
+      "settlementPriceBTC": 0.00238135,
+      "indexedPriceBTC": 0.00238135
     },
     {
       "entryType": "inscription-sale",
@@ -11773,10 +12038,15 @@
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
       "collectionName": "BEST BEFORE",
       "artworkName": "BEST BEFORE Nº316",
-      "timestamp": "2026-03-07 00:00:00 UTC",
+      "timestamp": "2026-03-07T17:23:24.000Z",
       "saleType": "secondary",
       "priceBTC": 0.001,
-      "source": "manual-secondary"
+      "source": "manual-secondary",
+      "transactionId": "4d88d522532cfb5918feb5d8b6b5a4169cb69156e0a9fa8a3772078d01969737",
+      "marketplace": "magiceden",
+      "priceBasis": "gross",
+      "settlementPriceBTC": 0.0009983,
+      "indexedPriceBTC": 0.0009983
     },
     {
       "entryType": "inscription-sale",
@@ -18389,7 +18659,11 @@
       "saleType": "secondary",
       "priceBTC": 0.00249638,
       "source": "historical-sales-archive",
-      "priceBasis": "marketplace-indexed"
+      "priceBasis": "marketplace-indexed",
+      "transactionId": "b848077d062f5de1911497ba53169179cefa0a24349cc1061bee55a0b04e5281",
+      "marketplace": "magiceden",
+      "settlementPriceBTC": 0.00249638,
+      "priceUSDAtSale": 226.4335238
     },
     {
       "entryType": "inscription-sale",
@@ -18401,7 +18675,11 @@
       "saleType": "secondary",
       "priceBTC": 0.00209838,
       "source": "historical-sales-archive",
-      "priceBasis": "marketplace-indexed"
+      "priceBasis": "marketplace-indexed",
+      "transactionId": "1749b6f68941cc0a2a7c0bd98f19777cafacbb06060fcf3b53be2ae5dbb2800a",
+      "marketplace": "magiceden",
+      "settlementPriceBTC": 0.00209838,
+      "priceUSDAtSale": 146.20219238
     },
     {
       "entryType": "inscription-sale",
@@ -18413,7 +18691,11 @@
       "saleType": "secondary",
       "priceBTC": 0.00331919,
       "source": "historical-sales-archive",
-      "priceBasis": "marketplace-indexed"
+      "priceBasis": "marketplace-indexed",
+      "transactionId": "086719d0efba3fd995248dc5f2fc4ee858aa333e3f553cf38200a15be454f77d",
+      "marketplace": "magiceden",
+      "settlementPriceBTC": 0.00331919,
+      "priceUSDAtSale": 219.46889221
     },
     {
       "entryType": "inscription-sale",
@@ -18425,7 +18707,11 @@
       "saleType": "secondary",
       "priceBTC": 0.00299388,
       "source": "historical-sales-archive",
-      "priceBasis": "marketplace-indexed"
+      "priceBasis": "marketplace-indexed",
+      "transactionId": "db005c8484a2e6c69ae6882c6d1ba1da49c89ef93353e56e4b5790cc64663fe1",
+      "marketplace": "magiceden",
+      "settlementPriceBTC": 0.00299388,
+      "priceUSDAtSale": 197.95899813
     },
     {
       "entryType": "inscription-sale",
@@ -18437,24 +18723,29 @@
       "saleType": "secondary",
       "priceBTC": 0.00349138,
       "source": "historical-sales-archive",
-      "priceBasis": "marketplace-indexed"
+      "priceBasis": "marketplace-indexed",
+      "transactionId": "855d00183b8ced5e47e5158e8ca3e0f9c63b379c2941625f665a3b79601dd332",
+      "marketplace": "magiceden",
+      "settlementPriceBTC": 0.00349138,
+      "priceUSDAtSale": 234.91450071
     },
     {
       "entryType": "inscription-sale",
       "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi117",
       "collectionSlug": "manufactured-by-lemonhaze",
       "collectionName": "Manufactured",
-      "artworkName": "Inscription #66625266",
+      "artworkName": "Manufactured Nº119",
       "timestamp": "2025-11-02T20:26:54.000Z",
       "saleType": "secondary",
       "priceBTC": 0.00316926,
-      "source": "ord.net-public-insights",
+      "source": "ord.net+satflow",
       "transactionId": "15d4c89f756d2776d985f3e48e225b1e3991d7fa1a6327a302fcb3b90904d976",
-      "marketplace": "ord.net",
+      "marketplace": "magiceden",
       "priceBasis": "marketplace-indexed",
       "from": "bc1pmcw22rprlr0ncs7fc9n5p2lt7fvavrupcm8e0hm2392y9j0kv9qsr5ahtl",
       "to": "bc1p9vjc7xgs2335hgqx8ayx0n6cdnm8649p3a4kfh7avdj7ex7ndyzqhd2pk0",
-      "priceUSDAtSale": 348.2826901326
+      "priceUSDAtSale": 348.2826901326,
+      "settlementPriceBTC": 0.00309043
     },
     {
       "entryType": "inscription-sale",
@@ -19508,7 +19799,8 @@
       "priceBasis": "marketplace-indexed",
       "from": "bc1pck7m5qg0rmxl8se8p37j267wsxnpe2qfwaxtqfahhx4wae2aq8uq3sy6l6",
       "to": "bc1pf2crnrmh4dex6p98fm3epdma6wmmrp66m44f9e9rujthtmzk9emsts9p5t",
-      "priceUSDAtSale": 338.225958
+      "priceUSDAtSale": 338.225958,
+      "settlementPriceBTC": 0.0041613
     },
     {
       "entryType": "inscription-sale",
@@ -19583,7 +19875,7 @@
       "inscriptionId": "ae9ffc6fe4f4474bb464dfc730e18189f38e0a155a756694d00c76ebd8a062eci0",
       "collectionSlug": "minute-papillon-editions-by-lemonhaze",
       "collectionName": "Minute, papillon! Edition",
-      "artworkName": "Minute, papillon! [21 Editions]",
+      "artworkName": "Minute, papillon! Edition 6 of 21",
       "timestamp": "2026-07-12T05:37:33.590Z",
       "saleType": "secondary",
       "priceBTC": 0.002,
@@ -19593,7 +19885,8 @@
       "priceBasis": "marketplace-indexed",
       "from": "bc1p8tjvsvk2mnzemrmtavqdushnanqnqn5qfwl3397qu50myd9u92hsrqzzwc",
       "to": "bc1p872ydtxwkfc66n8fh6g8m9a9tr7gn80mw4rcfgmyzlp53v344ges8t6s42",
-      "priceUSDAtSale": 127.81174000000001
+      "priceUSDAtSale": 127.81174000000001,
+      "settlementPriceBTC": 0.00194006
     },
     {
       "entryType": "inscription-sale",
@@ -19835,6 +20128,997 @@
       "priceBasis": "marketplace-indexed",
       "settlementPriceBTC": 0.00138156,
       "priceUSDAtSale": 99.3477341
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i34",
+      "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
+      "collectionName": "BEST BEFORE",
+      "artworkName": "BEST BEFORE Nº35",
+      "timestamp": "2025-11-08T20:40:04.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0009983,
+      "source": "satflow+mempool",
+      "transactionId": "b6c0785b5cff6370461a2012d44e34b6bda263572118d809bf90e6984428df99",
+      "marketplace": "satflow",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0009983,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i235",
+      "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
+      "collectionName": "BEST BEFORE",
+      "artworkName": "BEST BEFORE Nº236",
+      "timestamp": "2026-09-07T13:48:56.972Z",
+      "saleType": "secondary",
+      "priceBTC": 0.002,
+      "source": "ord.net+satflow",
+      "transactionId": "e8b883a81a1bfd3e2c5509e6aaab2c4245884a768ed52981f708a75f8c497dfb",
+      "marketplace": "ord.net",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0019833,
+      "priceUSDAtSale": 158.69106
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i134",
+      "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
+      "collectionName": "BEST BEFORE",
+      "artworkName": "BEST BEFORE Nº135",
+      "timestamp": "2026-09-10T04:53:55.277Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00035,
+      "source": "ord.net+satflow",
+      "transactionId": "27740e401134eb87a4360d85c4609495baabb650a6f1389275c33252aeeb7eb5",
+      "marketplace": "ord.net",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00031582,
+      "priceUSDAtSale": 27.4098615
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "cf1523e591ad8a35bf19dee60247a22a0510e8cc85ea12a7c147cd08fffcc9cci0",
+      "collectionSlug": "deprivation-by-lemonhaze",
+      "collectionName": "Deprivation (Prints)",
+      "artworkName": "Deprivation #27",
+      "timestamp": "2026-09-18T22:24:26.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0015,
+      "source": "ord.net+satflow",
+      "transactionId": "3fa69ec61c45c86697e177a7dd78f7cb8dd58622cf80d80301c54c133dd46b6d",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0015,
+      "priceUSDAtSale": 121.887615
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "acc05786eb4845d97f855dca8d52153c765ddf313237167f6d008ed45a2f400di0",
+      "collectionSlug": "prints-trilogy-by-lemonhaze",
+      "collectionName": "Trilogy (Prints)",
+      "artworkName": "Glass Breaker #2",
+      "timestamp": "2026-10-04T12:21:01.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0015,
+      "source": "ord.net+satflow",
+      "transactionId": "06886d8b6c50bae607b519f73706fb051f2b32effe8a4462fdc5886170a1a66a",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0015,
+      "priceUSDAtSale": 127.862475
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "6971d69cd007d8ca3a78e32a21ba67e3bf3cfd85d97f7b9167fbd3347bdf802fi0",
+      "collectionSlug": "satoshi-by-lemonhaze",
+      "collectionName": "Satoshi (Original & Editions)",
+      "artworkName": "Satoshi #12",
+      "timestamp": "2026-10-04T12:21:01.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00088,
+      "source": "ord.net+satflow",
+      "transactionId": "74497141d9e780eb6135bc839b22290458c53b0599f13305576f550b169c9ffc",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00088,
+      "priceUSDAtSale": 75.012652
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "c8192d6e0d90877d0ecb5d25151ea6dfe8964b7f96d5aaeffb0013c78cf3b322i222",
+      "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
+      "collectionName": "BEST BEFORE",
+      "artworkName": "BEST BEFORE Nº223",
+      "timestamp": "2026-10-09T06:15:54.306Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0004,
+      "source": "ord.net+satflow",
+      "transactionId": "2af42e6261878f4b1b1c9b127544bf487d5e6b3553905abf03b7097d53bc8f4c",
+      "marketplace": "ord.net",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00036594,
+      "priceUSDAtSale": 32.96276
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi313",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº315",
+      "timestamp": "2026-10-22T16:46:03.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0015,
+      "source": "ord.net+satflow",
+      "transactionId": "b1eb595edeebbc32fa623f5e3c29dfaf6ff231e92e6fb9de9269f83a62139943",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00149112,
+      "priceUSDAtSale": 121.934235
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi286",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº288",
+      "timestamp": "2026-10-24T14:20:04.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0015,
+      "source": "ord.net+satflow",
+      "transactionId": "5938ddd6894caec6cab5566f0662edd82ddcf23f42165c52b26236a63e181d01",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0015,
+      "priceUSDAtSale": 120.332715
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "302181c2574ccd3525f11cc8cef4a9cb659e05509ff248f11ed4e7498e6e9652i0",
+      "collectionSlug": "satoshi-by-lemonhaze",
+      "collectionName": "Satoshi (Original & Editions)",
+      "artworkName": "Satoshi #55",
+      "timestamp": "2026-11-27T20:41:26.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00088,
+      "source": "ord.net+satflow",
+      "transactionId": "5a0726a627d78d9c8077dda2f4266249b51eaffb9de43bcf7ccf8fced0a71a12",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00088,
+      "priceUSDAtSale": 52.5002368
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "5787f0fd1fa4c80dddc58de2ae9bc1469790d64ba929156affae23251164bc7ci0",
+      "collectionSlug": "deprivation-by-lemonhaze",
+      "collectionName": "Deprivation (Prints)",
+      "artworkName": "Deprivation #16",
+      "timestamp": "2026-11-27T20:41:26.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00125,
+      "source": "ord.net+satflow",
+      "transactionId": "fc9efcc4ebb53561b44f0b3b62f6ee4a6182e7562221ea9d2b4d465ad677fe99",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00125,
+      "priceUSDAtSale": 74.5742
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "f32cd74042c860cb4b9bb2c8c1c256b03b103ecfbe37ed5a853651ee35cfc820i0",
+      "collectionSlug": "tentation-by-lemonhaze",
+      "collectionName": "La Tentation",
+      "artworkName": "La Tentation Nº 12",
+      "timestamp": "2026-12-12T23:08:18.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "3b30a33af4c0cc3c71ac41c303ffc0659e2c996070271fdd67118d8a4d6d0cd7",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "472c57208d1b9d0e9f264ee50406e2eb360a956bdcf85a7c833a17280fcd9df7i0",
+      "collectionSlug": "gentlemen-by-lemonhaze",
+      "collectionName": "Gentlemen",
+      "artworkName": "Gentleman Nº25",
+      "timestamp": "2026-12-12T23:08:18.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0008,
+      "source": "satflow+mempool",
+      "transactionId": "53a05223d50b125c51e410267ff97abe50ebade2e998cd0ddae169665885e905",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0008,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "afa00c11b063aaf34cefd197bc896a2e11d772d944f7c710040e9bcbd79b9bf7i0",
+      "collectionSlug": "berlin-by-lemonhaze",
+      "collectionName": "Berlin",
+      "artworkName": "Le Clochard",
+      "timestamp": "2026-12-12T23:08:18.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "satflow+mempool",
+      "transactionId": "9aa9621263cbebca24bf6be98287b3c8a4899cb0ea874a7dfe3aa2d42c8985cf",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "a9d395bc3d9258ffbe44470e0bc8b38369ae9e590226e5c781df440ef86171e6i0",
+      "collectionSlug": "games-by-lemonhaze",
+      "collectionName": "Games",
+      "artworkName": "Game Nº14",
+      "timestamp": "2026-12-12T23:08:18.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "9dfa2d2b03a58834a18337a733d7c32641d6a9a715c6101aa1a279cf4b27f17c",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "12b78c612d2a1581eb9333d23e208f6563958d8f4b1bedca708f539b9077c47fi0",
+      "collectionSlug": "artifacts-by-lemonhaze",
+      "collectionName": "The Artifacts",
+      "artworkName": "Basquiat",
+      "timestamp": "2026-12-12T23:08:18.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "b112f583e5b2c41e90cae6f8061b771c08eae68e63cb57224aa38cf7561d8f4b",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "aea2a3fcf6fb14be6da45b948e0582f72d02f4f63dcf80c2f93d5c5479e18f5di0",
+      "collectionSlug": "mending-fragments-by-lemonhaze",
+      "collectionName": "Mending Fragments",
+      "artworkName": "The Mask",
+      "timestamp": "2026-12-12T23:08:18.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "satflow+mempool",
+      "transactionId": "b88573b7574de6ea971dff2af469a983ab09eabde778a36ac3018fc8cc65fdc0",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "ad98671abe61bd087e8f34dde1e116f6b049d700db9dace5ec597aeae399f5c5i0",
+      "collectionSlug": "mirage-by-lemonhaze",
+      "collectionName": "Mirage (Prints)",
+      "artworkName": "Mirage #14",
+      "timestamp": "2026-12-12T23:08:18.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "e54e369c7601640e6a50c714a4a1b687e63e7e5a8e7d4368bd2d7c42d29b83a2",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "3329d8c0c921850fe20751dc2376a17f9c99e76f67f63ffabb43fa759e28dafdi0",
+      "collectionSlug": "candidly-yours-by-lemonhaze",
+      "collectionName": "Candidly Yours",
+      "artworkName": "L'Abreuvoir",
+      "timestamp": "2026-12-12T23:15:17.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "0f61b6f7f0bc443b10f7d06a7ee6f8ab2508c4a83572d21ea72f59e16439245a",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "6a5c171d9499c267481945f0273bbf20b71a351ee64600dc303e0d4399e235a3i0",
+      "collectionSlug": "games-by-lemonhaze",
+      "collectionName": "Games",
+      "artworkName": "Game Nº5",
+      "timestamp": "2026-12-12T23:15:17.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "ab201e1408a53ec16da1e4fbaff140479f2c793e3d8538edd9520e519498d81d",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "0603cd911128fdd1789109840a35bac3501ad4fbe33f5e72e2ed751fc44b1b8bi0",
+      "collectionSlug": "candidly-yours-by-lemonhaze",
+      "collectionName": "Candidly Yours",
+      "artworkName": "Printemps",
+      "timestamp": "2026-12-12T23:15:17.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "e7d31f9e1ce9a1a628704aeedd141d5790df963c30b9a87cbbc48811dda1ba88",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "5da02864211605cc47156ed337e01cbce9ac36d97c54a724a59ae4e7d297d518i0",
+      "collectionSlug": "cypherville",
+      "collectionName": "Cypherville",
+      "artworkName": "Creature #13",
+      "timestamp": "2026-12-12T23:58:12.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "abc97d0333380d86848bcba4a200b6d4cc887165b5d750e90a550ea59257a05b",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "989e251d09c3df3efd10a0b91b2a46db90f6b937d95476090a7ff8f87de39966i0",
+      "collectionSlug": "deville-by-lemonhaze",
+      "collectionName": "DeVille",
+      "artworkName": "DeVille Nº 13",
+      "timestamp": "2026-12-12T23:58:12.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "satflow+mempool",
+      "transactionId": "cf3e39b1d3b6638d718e451e9d0547746e074c56d79f8a1981873aed626afa49",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "5fd9b0dc4f549ca262b233d0543eb48000a5f25c0d7a31d940f23bb9d90e440ci0",
+      "collectionSlug": "ordinals-summer-by-lemonhaze",
+      "collectionName": "Ordinals Summer",
+      "artworkName": "Music Festival",
+      "timestamp": "2026-12-12T23:58:12.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0002,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "dca1b4311f0e0825f3888ff524b757a0ba94f9789c6ff8d464f25a4e8fabf257",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0002,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi51",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº53",
+      "timestamp": "2026-12-13T01:45:15.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "2c0f4daa09dd1a19eb1bdf713292fcd97164b124b0e09d0b64a58fc5e8fd7dcf",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi119",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº121",
+      "timestamp": "2026-12-13T01:45:15.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "2d9ea2d4e604fac35bfc16b52cc719a9d823b6c3886121c4cf3a5646151b47bf",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi0",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº2",
+      "timestamp": "2026-12-13T01:45:15.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.000111,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "36746e31643c670785f196c3ed7660d0dc8072c75ab02d7f280ca5ea8535d66b",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.000111,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi177",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº179",
+      "timestamp": "2026-12-13T01:45:15.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "876a5d0f67ada4c515e3dc591a251ae9ff5fe9fbffe7329d7ba87297e24ad63a",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi404",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº406",
+      "timestamp": "2026-12-13T01:45:15.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "e29f02b63c132ddf0894d97f5173b1e1df12eb91804c6472f669bf0d2aa08af5",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "521a84132bd5a10b7ea2b592c092e2a820f050a43f1f86f274b9aa7b2c3d1454i0",
+      "collectionSlug": "old-fashioned-by-lemonhaze",
+      "collectionName": "Old-Fashioned",
+      "artworkName": "Grey",
+      "timestamp": "2026-12-13T01:56:21.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "12bff74003511f4d9d4205a1c2ec8180336f5ff3cbd029247e07edcb66229966",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi44",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº46",
+      "timestamp": "2026-12-13T01:56:21.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "16a57f8086ee999d836ad74db5d6dec3c9fcc3340ed4c04cbb4dc6854df968cd",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi37",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº39",
+      "timestamp": "2026-12-13T01:56:21.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "687205be8e7a33b44bc878a5c45c011c9477cbd1a05ca68125478a46fef86904",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "1845677d7c89874908a4e898e4b9a7093393ad8ee80d43766f0ffd96e77832a1i0",
+      "collectionSlug": "deprivation-by-lemonhaze",
+      "collectionName": "Deprivation (Prints)",
+      "artworkName": "Deprivation #31",
+      "timestamp": "2026-12-13T01:56:21.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "e61156c906eaa0636f163911a54944364c191bd4d64b54054d10219be4b05fb8",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi188",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº190",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "0c524b49e1d889f53d200cf68e04b04658bc3179657e163da17b88d5546dfe64",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi415",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº417",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00012,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "1d9f10ae6fe244a0f508ee916b420b12a693532ce25c05f1dcb0069e0165091a",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00012,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi13",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº15",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "21c9e4d978114c6737606c60cea600b6d1013ba2569115e499edbebd17d24e9b",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi258",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº260",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "3fa4eda0ed9641587fe2bfc73baf91309110292dd35895fce348c7c58862293f",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi179",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº181",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "4fb3f142287d078ec0b59171440c86473e042886fb5bf544b9c3033b7ea7c347",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi405",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº407",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "58c282cbb4c9ac6c638ac1d48b263fe9ebbfc07001316657a9619b986efdacbb",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi312",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº314",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.000111,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "621ba1454c18a4b9e913606609880d1628b4ef3cc8410800303962bbe6e549f9",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.000111,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi364",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº366",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "6a82d137cb0cb5c1d036ee95ffe0e66d973a6aeb7ce5a76973df1b1a8e5df15e",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi190",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº192",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.000111,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "7adb3a76e5b463756757bc95ae8cc4b07208104a5e4a621c182e34479d3f6f55",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.000111,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi22",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº24",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00012,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "82b2d122d34cc5de7ccf7bdbd87012611a07dc2c01c5acb405f85a532bd334a0",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00012,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi21",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº23",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "8519c7d61cb65aacf8d908cf114c8627e2e8bd8769d6dd98b4d071a2b4a5df4f",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi180",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº182",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0001011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "982d9fe67dcf0b0037995cc07ba24e94cd9d747137559e46415ae7a594030e43",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.0001011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi19",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº21",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0000111,
+      "source": "ordinalswallet+mempool",
+      "transactionId": "a02e00972bd6da437a209b2d500596b98a2e1e94dae915fae90e3c633fe8ff32",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi24",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº26",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "acb5aa3a5ec11c0854ae88ed062ef6657b833c47413469a90ccf85b7e26ab516",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi189",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº191",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00012,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "b0ca0d337f96e10e3efd1da28e17bff88516ef271b5feb920115da8b652009da",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00012,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi187",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº189",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "d1c2fd06bc2efd04fd5762e60a4b894c7ae8781b4c575066bf3e3e612ae2fea7",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi32",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº34",
+      "timestamp": "2026-12-13T02:16:39.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00012,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "ef78cc37f57cc6052b1017338f5fd5e8836c56d098b3a1db92bc9e233271bdfc",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00012,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi321",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº323",
+      "timestamp": "2026-12-13T02:19:23.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "06fbfdb2016662f7ca1aab60ec887931b42e4eb908041bade0fe3b8f2f24caea",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi43",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº45",
+      "timestamp": "2026-12-13T02:19:23.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.000111,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "3b49c34f221d66b26f2a2ff0ad1f4c1e64b48a82973aad4072ee32c447f5e2db",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.000111,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi296",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº298",
+      "timestamp": "2026-12-13T02:19:23.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00011,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "686854b415fe38ca25d1e596f726081c578a92d467e7811dcebed212025fb80c",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.00011,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi355",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº357",
+      "timestamp": "2026-12-13T02:19:23.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.000111,
+      "source": "ordinalswallet+satflow",
+      "transactionId": "e4c3b0af356569b52ef829eaf8ba4c85aa705a0374d7a696c8be70f4ebbe2807",
+      "marketplace": "ordinalswallet",
+      "priceBasis": "settlement",
+      "settlementPriceBTC": 0.000111,
+      "outsideOrdNetSnapshot": "2027-01-01T16:20:28.466Z"
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi19",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº21",
+      "timestamp": "2026-12-13T04:04:21.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00100558,
+      "source": "ord.net+satflow",
+      "transactionId": "26410d610c9d7965aa214edb751263938f831fd53cb3159e253070c5d94cc34e",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00100558,
+      "priceUSDAtSale": 48.19286396
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi179",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº181",
+      "timestamp": "2026-12-13T15:24:34.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0007,
+      "source": "ord.net+satflow",
+      "transactionId": "d4a1d269a8898b881d872f90eb2f120bd1ece0c2729518438a913082b1c4a9c4",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0007,
+      "priceUSDAtSale": 33.554647
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi364",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº366",
+      "timestamp": "2026-12-13T17:57:51.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0007,
+      "source": "ord.net+satflow",
+      "transactionId": "72ff592b0b5ffc53b5a6b8269140e708e9d811928e41bb604942b41c683fbca0",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0007,
+      "priceUSDAtSale": 33.522972
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi44",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº46",
+      "timestamp": "2026-12-14T16:01:40.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.00090829,
+      "source": "ord.net+satflow",
+      "transactionId": "6727ce38d7b84ae01383da22eb6aee38460ba153228ead221637e67baaf88c6d",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.00090829,
+      "priceUSDAtSale": 42.69840408
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi0",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº2",
+      "timestamp": "2026-12-15T18:17:05.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0011033,
+      "source": "ord.net+satflow",
+      "transactionId": "4c7b8136f4affd059dcea9367ea66a0e9ecb2e2f3332866c20d63c315ea6cbbd",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0011033,
+      "priceUSDAtSale": 50.28594261
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "8ff32e77d434f3bada01bf93a4ca7b2fe3ce85c0bfd654e566471ce51da21d34i0",
+      "collectionSlug": "games-by-lemonhaze",
+      "collectionName": "Games",
+      "artworkName": "Game Nº10",
+      "timestamp": "2026-12-17T15:55:49.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.002,
+      "source": "ord.net+satflow",
+      "transactionId": "2bb28250402fe82d2fe359c9063198b56c539f40632052de37442a58b2e2395b",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.002,
+      "priceUSDAtSale": 90.81436
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi180",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº182",
+      "timestamp": "2026-12-23T21:18:57.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0013033,
+      "source": "ord.net+satflow",
+      "transactionId": "e7dc3e06573e3e34cd15374a5234a3f2821826eed839a7a4a692a13ecc6bfb76",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0013033,
+      "priceUSDAtSale": 61.1246136
+    },
+    {
+      "entryType": "inscription-sale",
+      "inscriptionId": "fe7de1e35036400088171f4419c9d231b37420d63db6653c6acc4b44bf3885fbi51",
+      "collectionSlug": "manufactured-by-lemonhaze",
+      "collectionName": "Manufactured",
+      "artworkName": "Manufactured Nº53",
+      "timestamp": "2026-12-25T02:59:38.000Z",
+      "saleType": "secondary",
+      "priceBTC": 0.0015033,
+      "source": "ord.net+satflow",
+      "transactionId": "f10915d897dbaa24a55303d18f34c7e74465a2d4648310d1b4f0141d9ca48cd4",
+      "marketplace": "satflow",
+      "priceBasis": "marketplace-indexed",
+      "settlementPriceBTC": 0.0015033,
+      "priceUSDAtSale": 74.16996573
     }
   ],
   "marketplaceCoverage": [
@@ -19844,7 +21128,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/1-of-1s-2026-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19853,7 +21137,7 @@
       "volumeBTC": 0.02687919,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/1on1-2025-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19862,7 +21146,7 @@
       "volumeBTC": 0.18918513,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/1on1-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19871,7 +21155,7 @@
       "volumeBTC": 0.24581916,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/artifacts-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19880,7 +21164,7 @@
       "volumeBTC": 0.07381075,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/bar-tapas-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19889,7 +21173,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/bento-box-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19898,16 +21182,16 @@
       "volumeBTC": 0.12917878,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/berlin-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
       "collectionName": "BEST BEFORE",
       "collectionSlug": "best-before-by-lemonhaze-x-ordinally",
-      "volumeBTC": 0.24341298,
+      "volumeBTC": 0.24616298,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/best-before-by-lemonhaze-x-ordinally",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19916,7 +21200,25 @@
       "volumeBTC": 0.0602419,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/candidly-yours-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
+      "priceBasis": "marketplace-indexed"
+    },
+    {
+      "collectionName": "Chrysalis",
+      "collectionSlug": "chrysalis-by-lemonhaze",
+      "volumeBTC": 0,
+      "source": "ord.net-public-collection-page",
+      "sourceUrl": "https://ord.net/collection/chrysalis-by-lemonhaze",
+      "asOf": "2027-01-01T16:20:28.466Z",
+      "priceBasis": "marketplace-indexed"
+    },
+    {
+      "collectionName": "Confabulation",
+      "collectionSlug": "confabulation-by-lemonhaze",
+      "volumeBTC": 0,
+      "source": "ord.net-public-collection-page",
+      "sourceUrl": "https://ord.net/collection/confabulation-by-lemonhaze",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19925,7 +21227,7 @@
       "volumeBTC": 0.51330375,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/cypherville-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19934,16 +21236,16 @@
       "volumeBTC": 0.0346173,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/dark-days-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
       "collectionName": "Deprivation (Prints)",
       "collectionSlug": "deprivation-prints-by-lemonhaze",
-      "volumeBTC": 0.14271555,
+      "volumeBTC": 0.14546555,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/deprivation-prints-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19952,7 +21254,7 @@
       "volumeBTC": 0.03725998,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/deville-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19961,7 +21263,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/discography-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19970,7 +21272,7 @@
       "volumeBTC": 0.056605,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/downtown-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19979,7 +21281,7 @@
       "volumeBTC": 0.0401005,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/fading-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -19988,16 +21290,16 @@
       "volumeBTC": 0.04170825,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/framed-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
       "collectionName": "Games",
       "collectionSlug": "games-by-lemonhaze",
-      "volumeBTC": 0,
+      "volumeBTC": 0.002,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/games-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20006,7 +21308,7 @@
       "volumeBTC": 0.045166,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/generative-composition-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20015,7 +21317,7 @@
       "volumeBTC": 1.54074586,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/gentlemen-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20024,7 +21326,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/griffintown-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20033,7 +21335,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/into-the-wild-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20042,7 +21344,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/jardin-secret-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20051,7 +21353,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/liminality-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20060,7 +21362,7 @@
       "volumeBTC": 0.01194888,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/little-get-away-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20069,7 +21371,7 @@
       "volumeBTC": 0.1238775,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/lotus-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20078,16 +21380,16 @@
       "volumeBTC": 0.15194875,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/ma-ville-en-quatre-temps-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
       "collectionName": "Manufactured",
       "collectionSlug": "manufactured-by-lemonhaze",
-      "volumeBTC": 7.08613671,
+      "volumeBTC": 7.09636048,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/manufactured-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20096,7 +21398,7 @@
       "volumeBTC": 0.12721768,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/mending-fragments-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20105,7 +21407,7 @@
       "volumeBTC": 0.0342509,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/minute-papillon-editions-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20114,7 +21416,7 @@
       "volumeBTC": 0.14644561,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/mirage-prints-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20123,7 +21425,7 @@
       "volumeBTC": 0.01843835,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/miscellaneous-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20132,7 +21434,7 @@
       "volumeBTC": 0.06701365,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/montreal-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20141,7 +21443,7 @@
       "volumeBTC": 0.15413,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/oaxaca-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20150,7 +21452,7 @@
       "volumeBTC": 0.16424538,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/old-fashioned-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20159,7 +21461,7 @@
       "volumeBTC": 0.0547033,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/ordinals-summer-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20168,7 +21470,7 @@
       "volumeBTC": 0.49750546,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/orphelinat-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20177,7 +21479,7 @@
       "volumeBTC": 0.072784,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/polaroid-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20186,16 +21488,16 @@
       "volumeBTC": 0.20055496,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/portrait-2490-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
       "collectionName": "Satoshi (Original & Editions)",
       "collectionSlug": "satoshi-by-lemonhaze",
-      "volumeBTC": 0.15440214,
+      "volumeBTC": 0.15616214,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/satoshi-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20204,7 +21506,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/tad-small-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20213,7 +21515,16 @@
       "volumeBTC": 0.04975888,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/tentation-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
+      "priceBasis": "marketplace-indexed"
+    },
+    {
+      "collectionName": "Tin Box of Solitude",
+      "collectionSlug": "tin-box-of-solitude-by-lemonhaze",
+      "volumeBTC": 0,
+      "source": "ord.net-public-collection-page",
+      "sourceUrl": "https://ord.net/collection/tin-box-of-solitude-by-lemonhaze",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20222,16 +21533,16 @@
       "volumeBTC": 0.03174462,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/tori_no_roji_by_lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
       "collectionName": "Trilogy (Prints)",
       "collectionSlug": "trilogy-prints-by-lemonhaze",
-      "volumeBTC": 0.03142095,
+      "volumeBTC": 0.03292095,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/trilogy-prints-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20240,7 +21551,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/unregulated-minds-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20249,7 +21560,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/untitled-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20258,7 +21569,7 @@
       "volumeBTC": 0.0870758,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/volatility-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     },
     {
@@ -20267,7 +21578,7 @@
       "volumeBTC": 0,
       "source": "ord.net-public-collection-page",
       "sourceUrl": "https://ord.net/collection/world-tour-by-lemonhaze",
-      "asOf": "2026-09-07T12:07:12.336Z",
+      "asOf": "2027-01-01T16:20:28.466Z",
       "priceBasis": "marketplace-indexed"
     }
   ]
