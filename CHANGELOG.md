@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01 — Secondary sales through 2026
+
+Added 62 previously missing marketplace sales and matched the dated trade history to Bitcoin transactions. Six Minute, papillon! edition trades now count as resales. The release bundle still records the original sale. The lifetime volume calculation accounts for verified trades missing from the matching Ord.net snapshot. See [sales reconciliation](docs/DATA-SOURCES.md#marketplace-reconciliation-rules).
+
 ## 2026-11-24 — All Works year grouping
 
 The 2024 and 2025 one-of-one collections now appear in their named year sections on All Works. Curated collection years take precedence over pre-New-Year inscription timestamps, while those original dates remain unchanged and continue to order collections within each year.

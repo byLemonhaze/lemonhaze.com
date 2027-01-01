@@ -97,6 +97,20 @@ test("sales ledger formatters handle valid and invalid values", () => {
   );
 });
 
+test("legacy relative sale dates preserve units including minutes and months", (t) => {
+  const now = Date.UTC(2027, 0, 1);
+  t.mock.method(Date, 'now', () => now);
+  const day = 86_400_000;
+  const examples = [
+    ['1 second ago', 1000], ['2 mins', 120000], ['3hrs', 10800000],
+    ['502d', 502 * day], ['2 weeks', 14 * day], ['1 mo', 30.4375 * day],
+    ['2 months ago', 60.875 * day], ['1yr', 365.25 * day],
+  ];
+  for (const [label, delta] of examples) {
+    assert.equal(parseSalesTimestampMs(label), now - delta, label);
+  }
+});
+
 test("collection coverage raises resale volume without fabricating a trade count", () => {
   const summary = computeSalesSummary({
     summaryRows: [
@@ -112,4 +126,22 @@ test("collection coverage raises resale volume without fabricating a trade count
   assert.equal(summary.secondaryBtc, 0.7);
   assert.equal(summary.secondarySales, 1);
   assert.equal(summary.totalBtc, 0.8);
+});
+
+test("trades missing from an audited snapshot raise its floor exactly once", () => {
+  const collectionSlug = 'deprivation-by-lemonhaze';
+  const asOf = '2027-01-01T12:00:00Z';
+  const rows = [
+    { collectionSlug, saleType: 'secondary', priceBTC: 0.1 },
+    { collectionSlug, saleType: 'secondary', priceBTC: 0.03, outsideOrdNetSnapshot: asOf },
+  ];
+  function volume(volumeBTC, stamp) {
+    return computeSalesSummary({
+      summaryRows: rows,
+      marketplaceCoverage: [{ collectionSlug: 'deprivation-prints-by-lemonhaze', volumeBTC, asOf: stamp }],
+    }).secondaryBtc;
+  }
+  assert.equal(volume(0.2, asOf), 0.23);
+  assert.equal(volume(0.04, asOf), 0.13);
+  assert.equal(volume(0.23, '2027-01-02T12:00:00Z'), 0.23);
 });

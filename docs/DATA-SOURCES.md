@@ -93,6 +93,14 @@ After bootstrapping, ongoing edits should happen in `public/data/sales-master/hi
 
 ### Marketplace Reconciliation Rules
 
+The January 1, 2027 update covers 51 Ord.net collections, including the three most recent additions. It reconciles the dated ledger with Ord.net sales, Satflow charts, Ordinals Wallet sales, Gamma purchase events, Best in Slot history and confirmed Bitcoin transactions. Counterfeit Cards Series 00 is restricted to the Satoshi inscription IDs. The dated resale records include 26 sales for 0.05296581 BTC from October 20, 2025 at 23:41:14.191 UTC to the end of that Eastern calendar year and 107 sales for 0.21752788 BTC in calendar 2026 Eastern time.
+
+Count one sale per inscription and sale transaction. A separate delivery transaction can consolidate several paid fills. Exclude transfers, change outputs and aggregate rows. The original Minute, papillon! launch bundle covers the edition issue. Its six previously misclassified marketplace trades reconcile to the existing 0.03000090 BTC aggregate, which remains excluded from totals. Five predate the October 2025 cutoff.
+
+Use `priceBTC` once for volume. It preserves documented prices where available, otherwise the indexed amount or the confirmed seller payment. `indexedPriceBTC` records an alternative index price when a manual price takes precedence. `settlementPriceBTC` is a comparison amount. Dated totals use individual sales only.
+
+The lifetime coverage floor applies separately to each collection. An `outsideOrdNetSnapshot` timestamp on a verified sale identifies the exact snapshot that omitted it. Only matching timestamps increase that floor. The larger of this adjusted floor and the recorded individual total wins. Recheck exclusions against each new coverage snapshot. The Ord.net-only refresh cannot reproduce the full cross-market reconciliation.
+
 - Match the same trade by transaction ID when both feeds provide one.
 - Otherwise match by inscription ID and timestamp within a 36-hour window, which accommodates legacy date-only ledger rows. Do not deduplicate using the displayed calendar date.
 - Store timestamps as UTC and render sale dates in UTC. This prevents a late-evening Montreal trade from appearing as a different event when an indexer reports the following UTC date.
